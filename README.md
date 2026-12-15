@@ -1,19 +1,18 @@
+# Olá, eu sou o Willian 👋
 
-👋 **Olá!** Eu sou Willian Schwantz, atualmente no *quinto semestre* de Ciência da Computação.
+Estudante de Ciência da Computação na UNISC (Santa Cruz do Sul/RS). Gosto de construir ferramentas que tiram trabalho manual de quem está na operação: automação, integração entre sistemas e dados.
 
-🎶 Tenho uma paixão pela música que vai desde clássicos atemporais até batidas eletrônicas modernas. Sempre estou explorando novos artistas e gêneros musicais.
+## O que estou construindo
 
-🌳 Quando não estou *aventurando em conhecer novos lugares*, gosto de aproveitar a calma e a serenidade da vida rural em Candelária, onde moro. É um equilíbrio perfeito entre o mundo digital e a natureza.
+- **Conferência de Solo (TCC)**: aplicativo desktop que apoia o químico da Central Analítica da UNISC na conferência de resultados de análise de solo. Importa as planilhas do laboratório, aplica regras de triagem configuráveis, gera os formulários de repetição e libera os resultados no LIMS por RPA. As decisões de projeto estão registradas em ADRs, e o comportamento foi validado em visitas ao laboratório. Desenvolvido com apoio de IA (Claude) na escrita e revisão do código; levantamento de requisitos, decisões e validação com o laboratório conduzidos por mim.
+  `Python` `PySide6` `SQLite` `pywinauto` `pytest`
+- **[Painel Meteorológico — Região Sul](https://github.com/WillianSchwantz/Painel-Meteorol-gico-Regi-o-Sul)**: consulta de dados históricos de estações meteorológicas, com mapa OpenStreetMap, heatmap por interpolação IDW, isolinhas e alertas de alagamento e de ondas de calor e frio.
+  `Java 17` `Swing` `MySQL` `JDBC` `Maven`
 
+## Tecnologias
 
-![Fraga GitHub stats](https://github-readme-stats.vercel.app/api?username=WillianSchwantz&show_icons=true&theme=dracula&count_private=true)
+`Python` · `Java` · `JavaScript` · `SQL (MySQL, SQLite)` · `Git` · `pytest`
 
-## Tecnologias que eu uso nos meus estudos 📚
+## Contato
 
-<div style= "display: inline_block"><br/>
-<img align="center" alt="Will" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"/>
-<img align="center" alt="Will" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-line.svg"/>
-<img align="center" alt="Will" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg"/>
-<img align="center" alt="Will" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg"/>
-<img align="center" alt="Will" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"/>
-</div>
+[LinkedIn](https://www.linkedin.com/in/willian-felipe-schwantz/)
