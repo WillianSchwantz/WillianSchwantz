@@ -10,10 +10,13 @@ Estudante do último semestre de Ciência da Computação na UNISC (Santa Cruz d
 - **[Conferência de Pedidos — API REST e SQL](https://github.com/WillianSchwantz/conferencia-pedidos-api)**: sistema web de pré-separação para distribuidora fictícia que consulta pedidos e saldos em um ERP simulado via HTTP, calcula faltas e divergências cadastrais, controla duplicidade com `Idempotency-Key` e mantém histórico de conferências. Modelado com SQLAlchemy e testado tanto em SQLite quanto em Oracle Database Free (`python-oracledb` via Docker), com interface web, documentação de decisões e CI no GitHub Actions.
   `Python` `FastAPI` `HTTPX` `SQLAlchemy` `SQLite` `Oracle Database` `Docker` `JavaScript` `pytest`
 
+- **[Padronizador Offline de Planilhas](https://github.com/WillianSchwantz/padronizador-planilhas-offline)**: ferramenta web 100% offline em HTML, CSS e JavaScript puro (sem dependências externas) para converter planilhas enviadas por clientes em layouts diferentes (CSV `;`, `,` ou colagem `TAB` do Excel) em um arquivo padronizado para importação, apontando erros de código, quantidade e data linha a linha.
+  `JavaScript` `HTML` `CSS` `CSV / Excel` `Node Test Runner`
+
 - **[Painel Meteorológico — Região Sul](https://github.com/WillianSchwantz/Painel-Meteorol-gico-Regi-o-Sul)**: consulta de dados históricos de estações meteorológicas, com mapa OpenStreetMap, heatmap por interpolação IDW, isolinhas e alertas de alagamento e de ondas de calor e frio.
   `Java 17` `Swing` `MySQL` `JDBC` `Maven`
 
-*(Nos projetos em Python, utilizei assistentes de IA como apoio na escrita e revisão do código; levantamento de requisitos, modelagem, decisões técnicas e validação foram conduzidos por mim.)*
+*(Nos projetos mais recentes, utilizei assistentes de IA como apoio na escrita e revisão do código; levantamento de requisitos, modelagem, decisões técnicas e validação foram conduzidos por mim.)*
 
 ## Tecnologias
 
