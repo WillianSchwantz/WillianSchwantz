@@ -1,5 +1,7 @@
 # Olá, eu sou o Willian 👋
 
+**[Acessar meu portfólio em willianschwantz.dev](https://willianschwantz.dev/)** · [Testar os exemplos interativos](https://willianschwantz.dev/#projetos)
+
 Estudante do último semestre de Ciência da Computação na UNISC (Santa Cruz do Sul/RS, formatura prevista para fev/2027) e integrante da equipe da Central Analítica da UNISC. Construo e mantenho ferramentas que tiram trabalho manual de quem está na operação: aplicações web offline para padronização de planilhas, automação de interfaces (RPA), integração entre sistemas via API REST e consultas SQL.
 
 ## Projetos em destaque
